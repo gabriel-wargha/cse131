@@ -2,6 +2,7 @@ from LAB13 import sort_recursive
 
 def sort(array):
     sort_recursive(array, 0, len(array) -1)
+    return array
 
 assert(sort([1])) == [1]
 assert(sort([7])) == [7]
