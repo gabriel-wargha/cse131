@@ -1,0 +1,6 @@
+{
+    // The Python Environments extension wraps paths containing spaces
+    // ("Fall 2026") in two sets of quotes when running files. Turn it off
+    // for this folder so the Run button uses the plain Python extension.
+    "python.useEnvironmentsExtension": false
+}

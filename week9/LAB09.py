@@ -14,15 +14,19 @@
 
 
 def sort(array):
+    '''Function that receives one array and returns the sorted array it from the lowest element '''
+    # Setting the variables and creating an empty array of teh same size.
     size = len(array)
     src = array
     des = [0] * len(array)
     num = 2
     
+    # Checking the run, we always try to join 2 subsets. 
     while num > 1:
         num = 0
         i_begin = 0
         
+        # Finding what are the subsets index of the array that are in a crescent order. 
         while i_begin < size:
             
             i_end_1 = i_begin + 1
@@ -42,9 +46,12 @@ def sort(array):
                 i_end_2 += 1
         
             num += 1
+            
+            # Actually sorting the subsets.
             combine(src, des, i_begin, i_begin_2, i_end_2)
             i_begin = i_end_2
         
+        # Swiping the destination and source array to be ready for next iteration. 
         temp = des
         des = src
         src = temp
@@ -53,6 +60,7 @@ def sort(array):
 
 
 def combine(source, destination, i_begin, i_begin_2, i_end_2):
+    ''' Function that receives all indexes and both array and order the element between these indexes.'''
     i_end_1 = i_begin_2
     
     for i_destination in range (i_begin, i_end_2):
