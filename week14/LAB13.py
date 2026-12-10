@@ -6,6 +6,7 @@
 #      Sort a list using segregation sort method 
 # 4. What was the hardest part? Be as specific as possible.
 #      Understand the pseudocode logic was the hardest part for me. 
+#      I based my solution on brother Helfrige pseudocode
 # 5. How long did it take for you to complete the assignment?
 #    2h
 
